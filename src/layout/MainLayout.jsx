@@ -103,7 +103,7 @@ const MainLayout = () => {
               }}
               className={`w-full flex items-center gap-3 px-4 py-3 rounded-xl transition-all font-medium ${
                 currentTab === item.id 
-                  ? 'bg-blue-50 text-blue-700' 
+                  ? 'bg-blue-50 text-yellow-700' 
                   : 'text-gray-600 hover:bg-gray-100'
               }`}
             >
@@ -201,15 +201,7 @@ const MainLayout = () => {
                 <div className="w-24 h-24 bg-gray-100 rounded-full flex items-center justify-center text-gray-400 mb-6">
                   <FileText size={48} strokeWidth={1.5} />
                 </div>
-                <h3 className="text-lg font-semibold text-gray-800 mb-2">No notes found</h3>
                 <p className="text-gray-500 max-w-md">
-                  {searchQuery 
-                    ? `We couldn't find any notes matching "${searchQuery}".` 
-                    : currentTab === 'trash'
-                      ? "Your trash is empty."
-                      : currentTab === 'archive'
-                        ? "You haven't archived any notes yet."
-                        : "You don't have any notes yet. Create one to get started!"}
                 </p>
                 {currentTab === 'active' && !searchQuery && (
                   <button
