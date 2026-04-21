@@ -164,7 +164,7 @@ const MainLayout = () => {
             <Search className="absolute left-3 text-gray-400" size={18} />
             <input 
               type="text" 
-              placeholder="Search notes by title or content..."
+              placeholder="Search notes..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               className="w-full bg-gray-100 border-transparent focus:bg-white focus:border-blue-500 focus:ring-2 focus:ring-blue-200 rounded-xl pl-10 pr-4 py-2.5 text-sm transition-all outline-none"
@@ -184,7 +184,7 @@ const MainLayout = () => {
           <div className="max-w-7xl mx-auto">
             <div className="flex items-end justify-between mb-6">
               <div>
-                <h1 className="text-2xl font-bold text-gray-900 capitalize hidden md:block">
+                <h1 className="text-xl md:text-2xl font-bold text-gray-900 capitalize hidden md:block">
                   {currentTab === 'active' ? 'My Notes' : currentTab}
                 </h1>
                 {selectedTag && (

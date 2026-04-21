@@ -41,12 +41,12 @@ const NoteCard = ({ note, onEdit, onView }) => {
         )}
       </div>
 
-      <div className="flex items-center justify-between pt-4 border-t border-gray-100 mt-auto">
-        <span className="text-xs text-gray-400 font-medium">
+      <div className="flex items-center justify-between pt-4 border-t border-gray-100 mt-auto gap-2">
+        <span className="text-xs text-gray-400 font-medium shrink-0">
           {new Date(note.updatedAt).toLocaleDateString()}
         </span>
         
-        <div className="flex gap-1">
+        <div className="flex gap-1 flex-wrap justify-end">
           {!note.isTrashed ? (
             <>
               <button

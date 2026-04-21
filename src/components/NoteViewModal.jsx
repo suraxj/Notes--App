@@ -5,7 +5,7 @@ const NoteViewModal = ({ isOpen, onClose, note }) => {
     <Modal isOpen={isOpen} onClose={onClose} title="Note Details">
       <div className="space-y-4">
         <div>
-          <h1 className="text-2xl font-bold text-gray-900">{note.title}</h1>
+          <h1 className="text-xl sm:text-2xl font-bold text-gray-900">{note.title}</h1>
           <p className="text-sm text-gray-500 mt-1">
             Last updated: {new Date(note.updatedAt).toLocaleString()}
           </p>
